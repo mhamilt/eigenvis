@@ -179,7 +179,7 @@ function draw_chladni() {
   pop();
 
   push();
-  translate((Nx * (scaler + 2)) / 2, (-Ny * (scaler + 2)) / 2);
+  translate((Nx * (scaler + 2)) / 2, (-Ny * (scaler)) / 2);
 
   push();
   translate((-Nx * scaler) / 2, (-Ny * scaler) / 2, -400);
