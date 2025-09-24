@@ -33,6 +33,7 @@ let mode = false;
 let camera_control;
 
 function setup() {
+  p5.disableFriendlyErrors = true; // disables FES
   createCanvas(Nx * scaler, Ny * scaler, WEBGL);
   camera_control = createCamera();
   background(220);
